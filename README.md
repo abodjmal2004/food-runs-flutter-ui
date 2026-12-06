@@ -5,6 +5,8 @@
 [![Platform](https://img.shields.io/badge/Platform-Android%20%7C%20iOS-blue.svg)](https://flutter.dev/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> A pixel-perfect Flutter UI for a food delivery app — onboarding to checkout, no backend required.
+
 A modern, high-fidelity Food Delivery Mobile UI built with **Flutter**. This project showcases a complete user journey from onboarding to checkout, featuring clean architecture, smooth transitions, and a premium mobile UX/UI design.
 
 ---
@@ -83,19 +85,25 @@ lib/
 
 ## 👨‍💻 Developer
 
-**Abod Jamal** — Software Developer & Mobile UI Specialist  
+**Abd Alrahman Shohada** — Software Developer & Mobile UI Specialist  
 Passionate about building modern mobile applications, clean architecture, and pixel-perfect user experiences. Based in Gaza, Palestine.
 
 ### 🌐 Connect With Me
 [![Telegram](https://img.shields.io/badge/Telegram-Contact-blue?logo=telegram)](https://t.me/xw_25aa)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?logo=instagram&logoColor=white)](https://instagram.com/xw_.0)
 [![GitHub](https://img.shields.io/badge/GitHub-abodjmal2004-black?logo=github)](https://github.com/abodjmal2004)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abod%20Jamal-blue?logo=linkedin)](https://www.linkedin.com/in/abod-jamal-dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abd%20Alrahman%20Shohada-blue?logo=linkedin)](https://www.linkedin.com/in/abod-jamal-dev/)
+
+---
+
+## 🤝 Contributing
+
+Found a screen that breaks on a small phone? Spotted a spacing that is off by two pixels? Open an issue or send a PR — screenshots help a lot. Take a look at [CONTRIBUTING.md](CONTRIBUTING.md) for the (short) workflow, and at the issues tagged [`good first issue`](https://github.com/abodjmal2004/food-runs-flutter-ui/labels/good%20first%20issue) if you want somewhere easy to start. Everyone here is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ---
 
 ## 📄 License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details. Copyright (c) 2026 Abd Alrahman Shohada.
 
 ---
 <p align="center">
