@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" alt="food-runs-flutter-ui" width="100%"></p>
+
 # 🍔 Food Runs - Modern Food Delivery UI
 
 [![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)](https://flutter.dev/)
